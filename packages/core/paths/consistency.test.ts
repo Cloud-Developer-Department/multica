@@ -18,6 +18,7 @@ describe("paths.workspace() shape", () => {
       new Set([
         "root",
         "usage",
+        "issueDocuments",
         "issues",
         "projects",
         "autopilots",
@@ -27,6 +28,7 @@ describe("paths.workspace() shape", () => {
         "newAgentAi",
         "chat",
         "squads",
+        "marketplace",
         "inbox",
         "myIssues",
         "runtimes",
